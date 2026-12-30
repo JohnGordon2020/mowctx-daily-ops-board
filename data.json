@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T13:57:29-06:00",
- "generatedAtLabel": "Wed, Dec 30, 2026 1:57 PM",
+ "generatedAt": "2026-12-30T14:19:15-06:00",
+ "generatedAtLabel": "Wed, Dec 30, 2026 2:19 PM",
  "date": "2026-12-30",
  "dateLabel": "Wednesday, December 30, 2026",
  "org": {
@@ -102,8 +102,8 @@
    "label": "12/31",
    "isToday": false,
    "total": 257,
-   "filled": 213,
-   "open": 44,
+   "filled": 214,
+   "open": 43,
    "pct": 83
   },
   {
