@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T07:56:56-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 7:56 AM",
+ "generatedAt": "2026-12-31T08:18:34-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 8:18 AM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
@@ -35,16 +35,16 @@
   {
    "label": "Paid Drivers",
    "key": "PAID_DRIVER",
-   "people": 9,
-   "shifts": 9,
-   "neighbors": 82
+   "people": 10,
+   "shifts": 10,
+   "neighbors": 97
   },
   {
    "label": "Mission Specialists",
    "key": "MISSION_SPECIALIST",
-   "people": 1,
-   "shifts": 1,
-   "neighbors": 15
+   "people": 0,
+   "shifts": 0,
+   "neighbors": 0
   },
   {
    "label": "Other Employees",
@@ -222,13 +222,13 @@
    "site": "MUM-C",
    "hasMM": true,
    "mealManager": "Sue D.",
-   "totalRoutes": 28,
+   "totalRoutes": 26,
    "coveredRoutes": 21,
    "deliveryRoutes": 25,
    "pickedUp": 1,
    "waiting": 19,
-   "open": 7,
-   "pctCovered": 75,
+   "open": 5,
+   "pctCovered": 81,
    "pctPickedUp": 4,
    "allPickedUp": false,
    "allCovered": false
@@ -1809,7 +1809,7 @@
    "isMealManager": false,
    "shiftType": "PaidDriver",
    "coverType": "PAID_DRIVER",
-   "coverName": "Shawn F.",
+   "coverName": "Dulce M.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 26,
@@ -2510,7 +2510,7 @@
    "pickedUp": false,
    "pickupTime": null,
    "stops": 11,
-   "meals": 7,
+   "meals": 19,
    "lat": 30.330166,
    "lng": -97.646658,
    "pickupEligible": true
@@ -2850,27 +2850,10 @@
    "pickedUp": false,
    "pickupTime": null,
    "stops": 10,
-   "meals": 12,
+   "meals": 20,
    "lat": 30.314781,
    "lng": -97.685488,
    "pickupEligible": true
-  },
-  {
-   "routeNumber": 83,
-   "jobName": "MUM-C 83",
-   "site": "MUM-C",
-   "hub": "North Central Austin Area",
-   "isMealManager": false,
-   "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
-   "pickedUp": false,
-   "pickupTime": null,
-   "stops": 0,
-   "meals": 8,
-   "lat": null,
-   "lng": null,
-   "pickupEligible": false
   },
   {
    "routeNumber": 84,
@@ -2922,23 +2905,6 @@
    "lat": 30.29051,
    "lng": -97.698312,
    "pickupEligible": true
-  },
-  {
-   "routeNumber": 88,
-   "jobName": "MUM-C 88",
-   "site": "MUM-C",
-   "hub": "North Central Austin Area",
-   "isMealManager": false,
-   "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
-   "pickedUp": false,
-   "pickupTime": null,
-   "stops": 0,
-   "meals": 12,
-   "lat": null,
-   "lng": null,
-   "pickupEligible": false
   },
   {
    "routeNumber": 0,
@@ -4783,8 +4749,8 @@
    "hub": "Extended Service Area",
    "isMealManager": false,
    "shiftType": "PaidDriver",
-   "coverType": "MISSION_SPECIALIST",
-   "coverName": "Monica M.",
+   "coverType": "PAID_DRIVER",
+   "coverName": "Shawn F.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 15,
