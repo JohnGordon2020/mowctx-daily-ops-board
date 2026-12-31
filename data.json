@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-31T08:48:21-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 8:48 AM",
+ "generatedAt": "2026-12-31T08:55:32-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 8:55 AM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
   "deliveryRoutes": 238,
-  "deliveryCovered": 217,
-  "openDelivery": 21,
+  "deliveryCovered": 220,
+  "openDelivery": 18,
   "pickedUp": 2,
-  "waiting": 215,
+  "waiting": 218,
   "allCovered": false,
   "allPickedUp": false,
   "mealManagers": 9,
@@ -21,7 +21,7 @@
   "coordCovered": 9,
   "coordNeeded": 0,
   "zeroMealSitesWithShifts": 3,
-  "totalNeighbors": 1498,
+  "totalNeighbors": 1495,
   "pctNeighborsByVolunteers": 82
  },
  "people": [
@@ -30,7 +30,7 @@
    "key": "VOLUNTEER",
    "people": 192,
    "shifts": 211,
-   "neighbors": 1235
+   "neighbors": 1232
   },
   {
    "label": "Paid Drivers",
@@ -42,9 +42,9 @@
   {
    "label": "Mission Specialists",
    "key": "MISSION_SPECIALIST",
-   "people": 2,
-   "shifts": 4,
-   "neighbors": 19
+   "people": 4,
+   "shifts": 7,
+   "neighbors": 47
   },
   {
    "label": "Other Employees",
@@ -54,7 +54,7 @@
    "neighbors": 0
   }
  ],
- "openNeighbors": 147,
+ "openNeighbors": 119,
  "week": [
   {
    "date": "2026-12-27",
@@ -102,9 +102,9 @@
    "label": "12/31",
    "isToday": true,
    "total": 247,
-   "filled": 226,
-   "open": 21,
-   "pct": 91
+   "filled": 231,
+   "open": 16,
+   "pct": 94
   },
   {
    "date": "2027-01-01",
@@ -148,12 +148,12 @@
    "hasMM": true,
    "mealManager": "Laurence J.",
    "totalRoutes": 57,
-   "coveredRoutes": 52,
+   "coveredRoutes": 55,
    "deliveryRoutes": 56,
    "pickedUp": 0,
-   "waiting": 51,
-   "open": 5,
-   "pctCovered": 91,
+   "waiting": 54,
+   "open": 2,
+   "pctCovered": 96,
    "pctPickedUp": 0,
    "allPickedUp": false,
    "allCovered": false
@@ -1638,8 +1638,8 @@
    "hub": "South River Crescent Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "MISSION_SPECIALIST",
+   "coverName": "Cleophas C.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 10,
@@ -1672,8 +1672,8 @@
    "hub": "South River Crescent Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "MISSION_SPECIALIST",
+   "coverName": "Robert H.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 8,
@@ -1774,8 +1774,8 @@
    "hub": "South River Crescent Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "MISSION_SPECIALIST",
+   "coverName": "Cleophas C.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 10,
@@ -2203,10 +2203,10 @@
    "coverName": "LCRA T.",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 7,
+   "stops": 6,
    "meals": 19,
-   "lat": 30.247845,
-   "lng": -97.775702,
+   "lat": 30.247767,
+   "lng": -97.776008,
    "pickupEligible": true
   },
   {
@@ -2288,10 +2288,10 @@
    "coverName": "LCRA T.",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 7,
+   "stops": 6,
    "meals": 9,
-   "lat": 30.254403,
-   "lng": -97.764384,
+   "lat": 30.254442,
+   "lng": -97.76423,
    "pickupEligible": true
   },
   {
@@ -2764,10 +2764,10 @@
    "coverName": "Tiffany H.",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 5,
+   "stops": 4,
    "meals": 11,
-   "lat": 30.311965,
-   "lng": -97.657502,
+   "lat": 30.312012,
+   "lng": -97.656808,
    "pickupEligible": true
   },
   {
