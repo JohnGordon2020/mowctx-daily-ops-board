@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-31T08:25:16-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 8:25 AM",
+ "generatedAt": "2026-12-31T08:48:21-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 8:48 AM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
-  "deliveryRoutes": 239,
-  "deliveryCovered": 213,
-  "openDelivery": 26,
+  "deliveryRoutes": 238,
+  "deliveryCovered": 217,
+  "openDelivery": 21,
   "pickedUp": 2,
-  "waiting": 211,
+  "waiting": 215,
   "allCovered": false,
   "allPickedUp": false,
   "mealManagers": 9,
@@ -22,15 +22,15 @@
   "coordNeeded": 0,
   "zeroMealSitesWithShifts": 3,
   "totalNeighbors": 1498,
-  "pctNeighborsByVolunteers": 81
+  "pctNeighborsByVolunteers": 82
  },
  "people": [
   {
    "label": "Volunteers",
    "key": "VOLUNTEER",
-   "people": 190,
-   "shifts": 209,
-   "neighbors": 1214
+   "people": 192,
+   "shifts": 211,
+   "neighbors": 1235
   },
   {
    "label": "Paid Drivers",
@@ -42,9 +42,9 @@
   {
    "label": "Mission Specialists",
    "key": "MISSION_SPECIALIST",
-   "people": 1,
-   "shifts": 2,
-   "neighbors": 7
+   "people": 2,
+   "shifts": 4,
+   "neighbors": 19
   },
   {
    "label": "Other Employees",
@@ -54,7 +54,7 @@
    "neighbors": 0
   }
  ],
- "openNeighbors": 180,
+ "openNeighbors": 147,
  "week": [
   {
    "date": "2026-12-27",
@@ -101,10 +101,10 @@
    "dow": "THU",
    "label": "12/31",
    "isToday": true,
-   "total": 248,
-   "filled": 222,
-   "open": 26,
-   "pct": 90
+   "total": 247,
+   "filled": 226,
+   "open": 21,
+   "pct": 91
   },
   {
    "date": "2027-01-01",
@@ -147,13 +147,13 @@
    "site": "CK",
    "hasMM": true,
    "mealManager": "Laurence J.",
-   "totalRoutes": 58,
-   "coveredRoutes": 50,
-   "deliveryRoutes": 57,
+   "totalRoutes": 57,
+   "coveredRoutes": 52,
+   "deliveryRoutes": 56,
    "pickedUp": 0,
-   "waiting": 49,
-   "open": 8,
-   "pctCovered": 86,
+   "waiting": 51,
+   "open": 5,
+   "pctCovered": 91,
    "pctPickedUp": 0,
    "allPickedUp": false,
    "allCovered": false
@@ -238,12 +238,12 @@
    "hasMM": true,
    "mealManager": "Pat R.",
    "totalRoutes": 18,
-   "coveredRoutes": 16,
+   "coveredRoutes": 17,
    "deliveryRoutes": 17,
    "pickedUp": 0,
-   "waiting": 15,
-   "open": 2,
-   "pctCovered": 89,
+   "waiting": 16,
+   "open": 1,
+   "pctCovered": 94,
    "pctPickedUp": 0,
    "allPickedUp": false,
    "allCovered": false
@@ -268,15 +268,15 @@
    "hasMM": true,
    "mealManager": "David H.",
    "totalRoutes": 24,
-   "coveredRoutes": 24,
+   "coveredRoutes": 23,
    "deliveryRoutes": 23,
    "pickedUp": 1,
-   "waiting": 22,
-   "open": 0,
-   "pctCovered": 100,
+   "waiting": 21,
+   "open": 1,
+   "pctCovered": 96,
    "pctPickedUp": 4,
    "allPickedUp": false,
-   "allCovered": true
+   "allCovered": false
   },
   {
    "site": "STM",
@@ -313,15 +313,15 @@
    "hasMM": true,
    "mealManager": "Daiva W.",
    "totalRoutes": 28,
-   "coveredRoutes": 26,
+   "coveredRoutes": 28,
    "deliveryRoutes": 27,
    "pickedUp": 0,
-   "waiting": 25,
-   "open": 2,
-   "pctCovered": 93,
+   "waiting": 27,
+   "open": 0,
+   "pctCovered": 100,
    "pctPickedUp": 0,
    "allPickedUp": false,
-   "allCovered": false
+   "allCovered": true
   }
  ],
  "congregate": [
@@ -1332,14 +1332,14 @@
    "hub": "East Crescent Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "VOLUNTEER",
+   "coverName": "Ian S.",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 10,
-   "meals": 18,
-   "lat": 30.281373,
-   "lng": -97.694648,
+   "stops": 13,
+   "meals": 23,
+   "lat": 30.281245,
+   "lng": -97.685862,
    "pickupEligible": true
   },
   {
@@ -1374,23 +1374,6 @@
    "meals": 6,
    "lat": 30.289258,
    "lng": -97.674179,
-   "pickupEligible": true
-  },
-  {
-   "routeNumber": 128,
-   "jobName": "CK 128",
-   "site": "CK",
-   "hub": "Central Austin Area",
-   "isMealManager": false,
-   "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
-   "pickedUp": false,
-   "pickupTime": null,
-   "stops": 3,
-   "meals": 5,
-   "lat": 30.280819,
-   "lng": -97.656575,
    "pickupEligible": true
   },
   {
@@ -1570,8 +1553,8 @@
    "hub": "South River Crescent Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "VOLUNTEER",
+   "coverName": "Roger G.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 9,
@@ -3185,8 +3168,8 @@
    "hub": "RR and PFLUG Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "VOLUNTEER",
+   "coverName": "Larry K.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 4,
@@ -3678,8 +3661,8 @@
    "hub": "Northwest Austin Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "VOLUNTEER",
-   "coverName": "Jessica P.",
+   "coverType": "OPEN",
+   "coverName": "",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 5,
@@ -4290,8 +4273,8 @@
    "hub": "Southeast Austin Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "MISSION_SPECIALIST",
+   "coverName": "Mark B.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 8,
@@ -4358,8 +4341,8 @@
    "hub": "Southeast Austin Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "MISSION_SPECIALIST",
+   "coverName": "Mark B.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 4,
