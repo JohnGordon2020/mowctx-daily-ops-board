@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T13:40:33-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 1:40 PM",
+ "generatedAt": "2026-12-31T14:04:24-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 2:04 PM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
@@ -21,7 +21,7 @@
   "coordCovered": 9,
   "coordNeeded": 0,
   "zeroMealSitesWithShifts": 3,
-  "totalNeighbors": 1438,
+  "totalNeighbors": 1432,
   "pctNeighborsByVolunteers": 75
  },
  "people": [
@@ -37,21 +37,21 @@
    "key": "PAID_DRIVER",
    "people": 17,
    "shifts": 27,
-   "neighbors": 177
+   "neighbors": 176
   },
   {
    "label": "Mission Specialists",
    "key": "MISSION_SPECIALIST",
    "people": 10,
    "shifts": 24,
-   "neighbors": 155
+   "neighbors": 152
   },
   {
    "label": "Other Employees",
    "key": "EMPLOYEE",
    "people": 4,
    "shifts": 5,
-   "neighbors": 27
+   "neighbors": 25
   }
  ],
  "openNeighbors": 0,
@@ -962,10 +962,10 @@
    "coverName": "Nicole S.",
    "pickedUp": true,
    "pickupTime": "12:52 PM",
-   "stops": 12,
+   "stops": 9,
    "meals": 16,
-   "lat": 30.253135,
-   "lng": -97.733264,
+   "lat": 30.253074,
+   "lng": -97.733303,
    "pickupEligible": true
   },
   {
@@ -1421,10 +1421,10 @@
    "coverName": "Lexi S.",
    "pickedUp": true,
    "pickupTime": "12:54 PM",
-   "stops": 6,
+   "stops": 4,
    "meals": 11,
-   "lat": 30.285906,
-   "lng": -97.712704,
+   "lat": 30.285218,
+   "lng": -97.713208,
    "pickupEligible": true
   },
   {
@@ -2628,10 +2628,10 @@
    "coverName": "Dulce M.",
    "pickedUp": true,
    "pickupTime": "1:00 PM",
-   "stops": 4,
+   "stops": 3,
    "meals": 4,
-   "lat": 30.305771,
-   "lng": -97.705573,
+   "lat": 30.306256,
+   "lng": -97.703095,
    "pickupEligible": true
   },
   {
