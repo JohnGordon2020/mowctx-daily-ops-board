@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T13:07:54-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 1:07 PM",
+ "generatedAt": "2026-12-31T13:33:25-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 1:33 PM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
@@ -21,7 +21,7 @@
   "coordCovered": 9,
   "coordNeeded": 0,
   "zeroMealSitesWithShifts": 3,
-  "totalNeighbors": 1440,
+  "totalNeighbors": 1439,
   "pctNeighborsByVolunteers": 75
  },
  "people": [
@@ -37,7 +37,7 @@
    "key": "PAID_DRIVER",
    "people": 17,
    "shifts": 27,
-   "neighbors": 179
+   "neighbors": 178
   },
   {
    "label": "Mission Specialists",
@@ -4175,10 +4175,10 @@
    "coverName": "Chriss C.",
    "pickedUp": true,
    "pickupTime": "10:34 AM",
-   "stops": 4,
+   "stops": 3,
    "meals": 5,
-   "lat": 30.35084,
-   "lng": -97.703278,
+   "lat": 30.350849,
+   "lng": -97.703512,
    "pickupEligible": true
   },
   {
