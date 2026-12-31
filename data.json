@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-31T10:19:00-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 10:19 AM",
+ "generatedAt": "2026-12-31T10:26:37-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 10:26 AM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
   "deliveryRoutes": 238,
-  "deliveryCovered": 233,
-  "openDelivery": 5,
+  "deliveryCovered": 232,
+  "openDelivery": 6,
   "pickedUp": 7,
-  "waiting": 226,
+  "waiting": 225,
   "allCovered": false,
   "allPickedUp": false,
   "mealManagers": 9,
@@ -22,15 +22,15 @@
   "coordNeeded": 0,
   "zeroMealSitesWithShifts": 3,
   "totalNeighbors": 1489,
-  "pctNeighborsByVolunteers": 83
+  "pctNeighborsByVolunteers": 82
  },
  "people": [
   {
    "label": "Volunteers",
    "key": "VOLUNTEER",
-   "people": 192,
-   "shifts": 211,
-   "neighbors": 1232
+   "people": 191,
+   "shifts": 210,
+   "neighbors": 1224
   },
   {
    "label": "Paid Drivers",
@@ -54,7 +54,7 @@
    "neighbors": 0
   }
  ],
- "openNeighbors": 27,
+ "openNeighbors": 35,
  "week": [
   {
    "date": "2026-12-27",
@@ -102,8 +102,8 @@
    "label": "12/31",
    "isToday": true,
    "total": 247,
-   "filled": 242,
-   "open": 5,
+   "filled": 241,
+   "open": 6,
    "pct": 98
   },
   {
@@ -133,15 +133,15 @@
    "hasMM": true,
    "mealManager": "Lasheka F.",
    "totalRoutes": 16,
-   "coveredRoutes": 16,
+   "coveredRoutes": 15,
    "deliveryRoutes": 15,
    "pickedUp": 0,
-   "waiting": 15,
-   "open": 0,
-   "pctCovered": 100,
+   "waiting": 14,
+   "open": 1,
+   "pctCovered": 94,
    "pctPickedUp": 0,
    "allPickedUp": false,
-   "allCovered": true
+   "allCovered": false
   },
   {
    "site": "CK",
@@ -703,8 +703,8 @@
    "hub": "Northwest Austin Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "VOLUNTEER",
-   "coverName": "Cara T.",
+   "coverType": "OPEN",
+   "coverName": "",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 8,
@@ -3391,8 +3391,8 @@
    "shiftType": "PickUpSite",
    "coverType": "VOLUNTEER",
    "coverName": "David H.",
-   "pickedUp": false,
-   "pickupTime": null,
+   "pickedUp": true,
+   "pickupTime": "10:21 AM",
    "stops": 0,
    "meals": 0,
    "lat": null,
