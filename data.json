@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-31T07:48:51-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 7:48 AM",
+ "generatedAt": "2026-12-31T07:56:56-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 7:56 AM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
-  "deliveryRoutes": 241,
-  "deliveryCovered": 210,
-  "openDelivery": 31,
+  "deliveryRoutes": 239,
+  "deliveryCovered": 211,
+  "openDelivery": 28,
   "pickedUp": 2,
-  "waiting": 208,
+  "waiting": 209,
   "allCovered": false,
   "allPickedUp": false,
   "mealManagers": 9,
@@ -22,15 +22,15 @@
   "coordNeeded": 0,
   "zeroMealSitesWithShifts": 3,
   "totalNeighbors": 1498,
-  "pctNeighborsByVolunteers": 80
+  "pctNeighborsByVolunteers": 81
  },
  "people": [
   {
    "label": "Volunteers",
    "key": "VOLUNTEER",
-   "people": 189,
-   "shifts": 208,
-   "neighbors": 1194
+   "people": 190,
+   "shifts": 209,
+   "neighbors": 1214
   },
   {
    "label": "Paid Drivers",
@@ -54,7 +54,7 @@
    "neighbors": 0
   }
  ],
- "openNeighbors": 207,
+ "openNeighbors": 187,
  "week": [
   {
    "date": "2026-12-27",
@@ -101,10 +101,10 @@
    "dow": "THU",
    "label": "12/31",
    "isToday": true,
-   "total": 250,
-   "filled": 219,
-   "open": 31,
-   "pct": 88
+   "total": 248,
+   "filled": 220,
+   "open": 28,
+   "pct": 89
   },
   {
    "date": "2027-01-01",
@@ -224,7 +224,7 @@
    "mealManager": "Sue D.",
    "totalRoutes": 28,
    "coveredRoutes": 21,
-   "deliveryRoutes": 27,
+   "deliveryRoutes": 25,
    "pickedUp": 1,
    "waiting": 19,
    "open": 7,
@@ -283,12 +283,12 @@
    "hasMM": true,
    "mealManager": "Donna W.",
    "totalRoutes": 27,
-   "coveredRoutes": 22,
+   "coveredRoutes": 23,
    "deliveryRoutes": 26,
    "pickedUp": 0,
-   "waiting": 21,
-   "open": 5,
-   "pctCovered": 81,
+   "waiting": 22,
+   "open": 4,
+   "pctCovered": 85,
    "pctPickedUp": 0,
    "allPickedUp": false,
    "allCovered": false
@@ -2509,10 +2509,10 @@
    "coverName": "Joy S.",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 6,
+   "stops": 11,
    "meals": 7,
-   "lat": 30.328479,
-   "lng": -97.63866,
+   "lat": 30.330166,
+   "lng": -97.646658,
    "pickupEligible": true
   },
   {
@@ -2849,10 +2849,10 @@
    "coverName": "Beverly S.",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 5,
+   "stops": 10,
    "meals": 12,
-   "lat": 30.313684,
-   "lng": -97.689317,
+   "lat": 30.314781,
+   "lng": -97.685488,
    "pickupEligible": true
   },
   {
@@ -2866,11 +2866,11 @@
    "coverName": "",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 5,
+   "stops": 0,
    "meals": 8,
-   "lat": 30.315879,
-   "lng": -97.681658,
-   "pickupEligible": true
+   "lat": null,
+   "lng": null,
+   "pickupEligible": false
   },
   {
    "routeNumber": 84,
@@ -2934,11 +2934,11 @@
    "coverName": "",
    "pickedUp": false,
    "pickupTime": null,
-   "stops": 5,
+   "stops": 0,
    "meals": 12,
-   "lat": 30.332191,
-   "lng": -97.656257,
-   "pickupEligible": true
+   "lat": null,
+   "lng": null,
+   "pickupEligible": false
   },
   {
    "routeNumber": 0,
@@ -4171,8 +4171,8 @@
    "hub": "Northeast Austin Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "VOLUNTEER",
+   "coverName": "Terra B.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 10,
