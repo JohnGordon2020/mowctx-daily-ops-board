@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-31T08:18:34-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 8:18 AM",
+ "generatedAt": "2026-12-31T08:25:16-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 8:25 AM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
   "deliveryRoutes": 239,
-  "deliveryCovered": 211,
-  "openDelivery": 28,
+  "deliveryCovered": 213,
+  "openDelivery": 26,
   "pickedUp": 2,
-  "waiting": 209,
+  "waiting": 211,
   "allCovered": false,
   "allPickedUp": false,
   "mealManagers": 9,
@@ -42,9 +42,9 @@
   {
    "label": "Mission Specialists",
    "key": "MISSION_SPECIALIST",
-   "people": 0,
-   "shifts": 0,
-   "neighbors": 0
+   "people": 1,
+   "shifts": 2,
+   "neighbors": 7
   },
   {
    "label": "Other Employees",
@@ -54,7 +54,7 @@
    "neighbors": 0
   }
  ],
- "openNeighbors": 187,
+ "openNeighbors": 180,
  "week": [
   {
    "date": "2026-12-27",
@@ -102,9 +102,9 @@
    "label": "12/31",
    "isToday": true,
    "total": 248,
-   "filled": 220,
-   "open": 28,
-   "pct": 89
+   "filled": 222,
+   "open": 26,
+   "pct": 90
   },
   {
    "date": "2027-01-01",
@@ -313,12 +313,12 @@
    "hasMM": true,
    "mealManager": "Daiva W.",
    "totalRoutes": 28,
-   "coveredRoutes": 24,
+   "coveredRoutes": 26,
    "deliveryRoutes": 27,
    "pickedUp": 0,
-   "waiting": 23,
-   "open": 4,
-   "pctCovered": 86,
+   "waiting": 25,
+   "open": 2,
+   "pctCovered": 93,
    "pctPickedUp": 0,
    "allPickedUp": false,
    "allCovered": false
@@ -4409,8 +4409,8 @@
    "hub": "Southeast Austin Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "MISSION_SPECIALIST",
+   "coverName": "Nicole S.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 3,
@@ -4460,8 +4460,8 @@
    "hub": "Southeast Austin Area",
    "isMealManager": false,
    "shiftType": "Volunteer",
-   "coverType": "OPEN",
-   "coverName": "",
+   "coverType": "MISSION_SPECIALIST",
+   "coverName": "Nicole S.",
    "pickedUp": false,
    "pickupTime": null,
    "stops": 4,
