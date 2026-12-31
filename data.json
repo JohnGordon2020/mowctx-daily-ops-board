@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T14:12:14-06:00",
- "generatedAtLabel": "Thu, Dec 31, 2026 2:12 PM",
+ "generatedAt": "2026-12-31T14:34:12-06:00",
+ "generatedAtLabel": "Thu, Dec 31, 2026 2:34 PM",
  "date": "2026-12-31",
  "dateLabel": "Thursday, December 31, 2026",
  "org": {
@@ -21,8 +21,8 @@
   "coordCovered": 9,
   "coordNeeded": 0,
   "zeroMealSitesWithShifts": 3,
-  "totalNeighbors": 1432,
-  "pctNeighborsByVolunteers": 75
+  "totalNeighbors": 1429,
+  "pctNeighborsByVolunteers": 76
  },
  "people": [
   {
@@ -37,7 +37,7 @@
    "key": "PAID_DRIVER",
    "people": 17,
    "shifts": 27,
-   "neighbors": 176
+   "neighbors": 173
   },
   {
    "label": "Mission Specialists",
@@ -2509,10 +2509,10 @@
    "coverName": "Lee M.",
    "pickedUp": true,
    "pickupTime": "12:40 PM",
-   "stops": 12,
+   "stops": 9,
    "meals": 23,
-   "lat": 30.304813,
-   "lng": -97.646284,
+   "lat": 30.304365,
+   "lng": -97.647172,
    "pickupEligible": true
   },
   {
